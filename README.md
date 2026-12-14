@@ -1,12 +1,12 @@
 # McCallum Clarke — Engineering Portfolio
 
-## Full-Stack & Applied AI Engineer
+## Backend & Applied AI Engineer · Full-Stack Product Delivery
 
 Product Systems • APIs • Data Pipelines • Integrations • Intelligent Automation
 
 I engineer complete product systems across frontend interfaces, typed contracts, backend services, persistence, external integrations, workflow state, automation, applied AI, reporting, and operator tooling.
 
-The strongest evidence in this portfolio is the implemented VantaBlade product environment: customer-facing and internal systems in which those capabilities operate together. The four public repositories below play a different role. They isolate recurring engineering patterns from that broader work so reliability, AI-control, integration, and automation decisions can be inspected independently.
+The strongest evidence in this portfolio is the implemented VantaBlade product environment: customer-facing and internal systems in which those capabilities operate together. The production-derived backend reliability case study documents selected mechanisms from the private Reactive Radar subsystem of RAD. Four additional standalone public repositories isolate recurring patterns so reliability, AI-control, integration, and automation decisions can be inspected independently.
 
 My strongest technical differentiation is end-to-end product ownership, with particular depth in backend/API engineering, data and workflow reliability, external integrations, intelligent automation, controlled applied AI, and operational tooling.
 
@@ -135,6 +135,24 @@ I respond with:
 - integrity checks before cached data or generated artifacts are reused
 
 The engineering goal is not to pretend uncertainty has disappeared. It is to make uncertainty visible, bounded, and operationally manageable.
+
+---
+
+## Featured production-derived backend case study
+
+### [Backend Reliability Engineering — Reactive Radar](https://github.com/vantablade-ai/backend-reliability-case-study)
+
+Selected reliability mechanisms implemented in VantaBlade's private production backend. Reactive Radar is the external-signal collection and processing subsystem of the internal commercial intelligence and acquisition platform (RAD).
+
+- Revision-aware idempotency: distinguish unchanged, changed, and incomplete revisions before skipping work.
+- PostgreSQL concurrency control: `FOR UPDATE SKIP LOCKED`, expiring leases, ownership guards, and revision fencing.
+- Durable recovery: persisted attempt reservations, bounded retry deadlines, and fenced settlement.
+- Notification deduplication: unique delivery identity, leased claims, and stable provider idempotency keys.
+- Safe diagnostics: bounded structured error information instead of arbitrary exception bodies.
+
+**Evidence boundary:** Public Python and SQL examples are faithful adaptations, not verbatim production code. The recorded verification is 26 Python tests passed and 18 PostgreSQL integration tests skipped; the adapted PostgreSQL locking and transaction behavior has not yet been executed in that verification environment. No throughput or exactly-once guarantee is claimed. See the [verification record](https://github.com/vantablade-ai/backend-reliability-case-study/blob/main/docs/verification.md).
+
+**Commercial relevance:** Reliability hardening of existing Python/PostgreSQL backends, external integrations, background processing, CRM synchronization, and recoverable notification workflows.
 
 ---
 
@@ -384,7 +402,7 @@ This supports transferable capability in CRM and campaign tooling, internal oper
 
 ## Evidence model and discipline
 
-Current product engineering has the highest prominence because it shows capabilities operating together inside complete software systems. Focused public proofs expose selected patterns for independent inspection. Historical implementations support additional capabilities only in their proper historical context.
+Current product engineering has the highest prominence because it shows capabilities operating together inside complete software systems. The production-derived backend case study links those systems to inspectable reliability mechanisms. Focused public proofs expose additional selected patterns for independent inspection. Historical implementations support additional capabilities only in their proper historical context.
 
 ```mermaid
 flowchart TD
@@ -398,6 +416,8 @@ flowchart TD
 ```
 
 The evidence layers answer different questions:
+
+- **Production-derived case study:** How were specific reliability problems addressed in an actual backend, and what can be inspected or reproduced without disclosing private source?
 
 - **Product-system evidence:** Can these capabilities operate together across interfaces, APIs, data, integrations, AI, and workflows?
 - **Focused public-proof evidence:** Can a reviewer inspect and reproduce a selected architectural pattern without access to private product source?
