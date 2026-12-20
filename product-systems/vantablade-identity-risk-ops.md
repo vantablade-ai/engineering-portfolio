@@ -189,7 +189,7 @@ The surrounding product environment includes typed frontend/backend contracts an
 - [Reliable Webhook Workflow](https://github.com/vantablade-ai/reliable-webhook-workflow) isolates durable intake, persisted jobs, atomic claims, retries, leases, recovery, and dead-letter behavior.
 - [Controlled AI Decision Pipeline](https://github.com/vantablade-ai/controlled-ai-decision-pipeline) isolates evidence snapshots, structured reasoning, deterministic policy, bounded model authority, and human approval.
 
-These proofs demonstrate related patterns; they do not reproduce the complete Identity Risk Ops product or establish that its private source is public.
+These projects demonstrate related patterns; they do not reproduce the complete Identity Risk Ops product or establish that its private source is public.
 
 ## 10. Evidence and claim boundaries
 
