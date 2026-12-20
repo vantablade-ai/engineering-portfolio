@@ -142,7 +142,7 @@ The system assembles structured findings and recommendations into report content
 
 These patterns apply outside security to due-diligence tools, research products, compliance assessments, lead enrichment, document generation, and other paid data workflows.
 
-## 9. Related public proof repositories
+## 9. Related public engineering repositories
 
 - [Reliable Data Intake Pipeline](https://github.com/vantablade-ai/reliable-data-intake-pipeline) isolates provider adapters, normalization, canonical records, deduplication, conflicts, and provenance.
 - [Controlled AI Decision Pipeline](https://github.com/vantablade-ai/controlled-ai-decision-pipeline) isolates schema-constrained reasoning, evidence quality, deterministic authority, and human review.
