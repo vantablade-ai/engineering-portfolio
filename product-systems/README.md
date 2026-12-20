@@ -4,7 +4,7 @@ These case studies document implemented VantaBlade product systems as engineerin
 
 VantaBlade builds security products. The portfolio uses those products to demonstrate broader full-stack and applied-AI engineering capability across interfaces, APIs, persistence, external providers, workflow reliability, automation, reporting, analytics, and operational tooling.
 
-The underlying product repositories are not linked here as public proof. Each study identifies what the implementation supports, keeps sensitive details abstract, and avoids unsupported claims about customers, performance, scale, certifications, or business outcomes.
+The underlying product repositories are not linked here as public implementation evidence. Each study identifies what the implementation supports, keeps sensitive details abstract, and avoids unsupported claims about customers, performance, scale, certifications, or business outcomes.
 
 ## Case studies
 
@@ -22,9 +22,9 @@ A multi-provider identity-intelligence workflow that normalizes heterogeneous ex
 
 A compact public data product connecting anonymous intake, HIBP retrieval, normalized result presentation, report generation, persistence, delivery, analytics, and the downstream DeepScan funnel.
 
-## How these studies relate to the public proofs
+## How these studies relate to the public engineering projects
 
-Product systems show capabilities operating together. The public proof repositories isolate recurring patterns so a reviewer can inspect and run them independently:
+Product systems show capabilities operating together. The public engineering repositories isolate recurring patterns so a reviewer can inspect and run them independently:
 
 - [Reliable Data Intake Pipeline](https://github.com/vantablade-ai/reliable-data-intake-pipeline)
 - [Controlled AI Decision Pipeline](https://github.com/vantablade-ai/controlled-ai-decision-pipeline)
