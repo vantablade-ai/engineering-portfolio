@@ -73,19 +73,19 @@ This portfolio makes no blanket claim that FreeScan identifiers or results are p
 
 ---
 
-## Product systems → engineering patterns → public proofs
+## Product systems → engineering patterns → public engineering projects
 
-Complete product systems demonstrate integration and ownership. Focused public proofs make selected patterns reproducible and easy to inspect in isolation.
+Complete product systems demonstrate integration and ownership. Focused engineering projects make selected patterns reproducible and easy to inspect in isolation.
 
 ```mermaid
 flowchart LR
     A["Implemented VantaBlade<br/>Product Systems"]
     --> B["Integrated Engineering Capability<br/>UI • APIs • Data • Workflows • AI • Operations"]
     --> C["Recurring Engineering Patterns"]
-    --> D["Focused Public Proofs<br/>Independently Inspectable Evidence"]
+    --> D["Engineering Projects<br/>Independently Inspectable Evidence"]
 ```
 
-| Product system | Major engineering areas | Related focused proofs |
+| Product system | Major engineering areas | Related engineering projects |
 | --- | --- | --- |
 | Identity Risk Ops | Authenticated SaaS, multi-tenancy, authorization, workflow state, background operations, reporting, analytics | [Data Intake](https://github.com/vantablade-ai/reliable-data-intake-pipeline), [Webhook Workflow](https://github.com/vantablade-ai/reliable-webhook-workflow), [Controlled AI](https://github.com/vantablade-ai/controlled-ai-decision-pipeline) |
 | DeepScan | Provider integrations, normalization, deterministic and AI-assisted analysis, commerce intake, async workflow, reporting | [Data Intake](https://github.com/vantablade-ai/reliable-data-intake-pipeline), [Controlled AI](https://github.com/vantablade-ai/controlled-ai-decision-pipeline), [Webhook Workflow](https://github.com/vantablade-ai/reliable-webhook-workflow) |
@@ -152,13 +152,13 @@ Selected reliability mechanisms implemented in VantaBlade's private production b
 - Notification deduplication: unique delivery identity, leased claims, and stable provider idempotency keys.
 - Safe diagnostics: bounded structured error information instead of arbitrary exception bodies.
 
-**Evidence boundary:** Public Python and SQL examples are faithful adaptations, not verbatim production code. The recorded verification is 26 Python tests passed and 18 PostgreSQL integration tests skipped; the adapted PostgreSQL locking and transaction behavior has not yet been executed in that verification environment. No throughput or exactly-once guarantee is claimed. See the [verification record](https://github.com/vantablade-ai/backend-reliability-case-study/blob/main/docs/verification.md).
+**Implementation scope and limitations:** Public Python and SQL examples are faithful adaptations, not verbatim production code. The recorded verification is 26 Python tests passed and 18 PostgreSQL integration tests skipped; the adapted PostgreSQL locking and transaction behavior has not yet been executed in that verification environment. No throughput or exactly-once guarantee is claimed. See the [verification record](https://github.com/vantablade-ai/backend-reliability-case-study/blob/main/docs/verification.md).
 
-**Commercial relevance:** Reliability hardening of existing Python/PostgreSQL backends, external integrations, background processing, CRM synchronization, and recoverable notification workflows.
+**Industry applications:** Reliability hardening of existing Python/PostgreSQL backends, external integrations, background processing, CRM synchronization, and recoverable notification workflows.
 
 ---
 
-## Focused public engineering proofs
+## Focused engineering projects
 
 The following repositories are focused, independently inspectable implementations of recurring engineering patterns used across broader product engineering work. They provide reproducible evidence of specific reliability, AI-control, integration, and workflow behaviors without attempting to reproduce the entire VantaBlade product environment.
 
@@ -182,9 +182,9 @@ Provider-specific adapters feed typed models and deterministic decision logic, w
 - transactional SQLite persistence
 - provenance, controlled API errors, and deterministic failure-path tests
 
-**Boundary:** The proof uses synthetic providers and local SQLite persistence so its data-reliability behavior is reproducible. It does not claim production-scale throughput or replace the separate PostgreSQL/Supabase product evidence.
+**Boundary:** The implementation uses synthetic providers and local SQLite persistence so its data-reliability behavior is reproducible. It does not claim production-scale throughput or replace the separate PostgreSQL/Supabase product evidence.
 
-**Commercial relevance:** Provider integrations, ingestion APIs, enrichment and ETL-style workflows, canonical data modeling, deduplication, review queues, and unreliable external-data handling.
+**Industry applications:** Provider integrations, ingestion APIs, enrichment and ETL-style workflows, canonical data modeling, deduplication, review queues, and unreliable external-data handling.
 
 ### 2. [Controlled AI Decision Pipeline](https://github.com/vantablade-ai/controlled-ai-decision-pipeline)
 
@@ -215,7 +215,7 @@ flowchart LR
 
 **Boundary:** The model can reason and recommend, but it cannot grant itself operational authority. High confidence cannot compensate for poor evidence, and weak or conflicting evidence cannot silently become an automated action.
 
-**Commercial relevance:** AI product features, operator copilots, decision-support systems, controlled automation, review workflows, and human-in-the-loop applications.
+**Industry applications:** AI product features, operator copilots, decision-support systems, controlled automation, review workflows, and human-in-the-loop applications.
 
 ### 3. [Reliable Webhook Workflow](https://github.com/vantablade-ai/reliable-webhook-workflow)
 
@@ -245,9 +245,9 @@ flowchart LR
 - deterministic clock/jitter testing
 - recoverable at-least-once execution
 
-**Boundary:** The proof does not claim distributed exactly-once side effects. If a worker dies after an external side effect succeeds but before local completion is committed, the operation may be attempted again; downstream idempotency is still required where that boundary matters.
+**Boundary:** The implementation does not claim distributed exactly-once side effects. If a worker dies after an external side effect succeeds but before local completion is committed, the operation may be attempted again; downstream idempotency is still required where that boundary matters.
 
-**Commercial relevance:** SaaS integrations, payment/event processing, webhook consumers, background workers, retryable API jobs, integration hardening, and failure recovery.
+**Industry applications:** SaaS integrations, payment/event processing, webhook consumers, background workers, retryable API jobs, integration hardening, and failure recovery.
 
 ### 4. [Signal-to-Content Automation Pipeline](https://github.com/vantablade-ai/signal-to-content-automation-pipeline)
 
@@ -269,13 +269,13 @@ Source adapters, normalization, filtering, deduplication, AI-assisted stages, de
 - optional FFmpeg media rendering and local artifact packaging
 - deterministic offline execution
 
-**Boundary:** Publishing, uploading, and social-media posting are intentionally outside this proof. It demonstrates reliable artifact production, lineage, selective recomputation, failure isolation, and safe resumption—not production social publishing.
+**Boundary:** Publishing, uploading, and social-media posting are intentionally outside this implementation. It demonstrates reliable artifact production, lineage, selective recomputation, failure isolation, and safe resumption—not production social publishing.
 
-**Commercial relevance:** Research pipelines, document and report generation, media processing, batch automation, AI-assisted operations, and resumable artifact-producing workflows.
+**Industry applications:** Research pipelines, document and report generation, media processing, batch automation, AI-assisted operations, and resumable artifact-producing workflows.
 
 ---
 
-## Public proof capability matrix
+## Engineering project capability matrix
 
 “✓” means the behavior is directly demonstrated in that repository.
 
@@ -404,17 +404,17 @@ This supports transferable capability in CRM and campaign tooling, internal oper
 
 ## Evidence model and discipline
 
-Current product engineering has the highest prominence because it shows capabilities operating together inside complete software systems. The production-derived backend case study links those systems to inspectable reliability mechanisms. Focused public proofs expose additional selected patterns for independent inspection. Historical implementations support additional capabilities only in their proper historical context.
+Current product engineering has the highest prominence because it shows capabilities operating together inside complete software systems. The production-derived backend case study links those systems to inspectable reliability mechanisms. Focused engineering projects expose additional selected patterns for independent inspection. Historical implementations support additional capabilities only in their proper historical context.
 
 ```mermaid
 flowchart TD
     A["Current Product Engineering<br/>Primary integrated evidence"]
-    B["Focused Public Proofs<br/>Inspectable pattern evidence"]
+    B["Engineering Projects<br/>Inspectable pattern evidence"]
     C["Historical Implementations<br/>Context-labeled supporting evidence"]
     A --> D["Evidence-Backed Capability Map"]
     B --> D
     C --> D
-    D --> E["Commercial Applications<br/>Roles • Product Teams • Contract Work"]
+    D --> E["Industry Applications<br/>Roles • Product Teams • Contract Work"]
 ```
 
 The evidence layers answer different questions:
@@ -422,10 +422,10 @@ The evidence layers answer different questions:
 - **Production-derived case study:** How were specific reliability problems addressed in an actual backend, and what can be inspected or reproduced without disclosing private source?
 
 - **Product-system evidence:** Can these capabilities operate together across interfaces, APIs, data, integrations, AI, and workflows?
-- **Focused public-proof evidence:** Can a reviewer inspect and reproduce a selected architectural pattern without access to private product source?
+- **Engineering project evidence:** Can a reviewer inspect and reproduce a selected architectural pattern without access to private product source?
 - **Historical implementation evidence:** Was the capability implemented previously, and is it being described with the correct time and scope boundaries?
 
-Not every VantaBlade source repository is public. Product case studies describe verified implementation evidence without implying public source access. Public proofs use synthetic data, local persistence, deterministic providers, or mock adapters where that makes the relevant behavior reproducible.
+Not every VantaBlade source repository is public. Product case studies describe verified implementation evidence without implying public source access. Public engineering projects use synthetic data, local persistence, deterministic providers, or mock adapters where that makes the relevant behavior reproducible.
 
 ### Claim boundaries
 
@@ -445,7 +445,7 @@ No customer counts, revenue, throughput, uptime, formal security certifications,
 
 ---
 
-## Work and commercial applications
+## Collaboration and industry applications
 
 For employers, startups, agencies, product teams, and contract clients, this evidence applies to work involving:
 
