@@ -102,12 +102,12 @@ The frontend preserves product and attribution context across FreeScan results a
 - anonymous-to-paid conversion flows
 - first-party product analytics
 
-## 9. Related public proof repositories
+## 9. Related engineering repositories
 
 - [Reliable Data Intake Pipeline](https://github.com/vantablade-ai/reliable-data-intake-pipeline) isolates external-data validation, normalization, canonicalization, and failure routing.
 - [Reliable Webhook Workflow](https://github.com/vantablade-ai/reliable-webhook-workflow) isolates durable external-event processing, idempotency, background work, and recovery patterns relevant to downstream paid workflows.
 
-FreeScan is intentionally not mapped to the Controlled AI proof as a primary relationship: its strongest evidence is public API integration, external-data transformation, reporting, and funnel workflow.
+FreeScan is intentionally not mapped to the Controlled AI implementation as a primary relationship: its strongest evidence is public API integration, external-data transformation, reporting, and funnel workflow.
 
 ## 10. Evidence and claim boundaries
 
