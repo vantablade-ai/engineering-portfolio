@@ -10,11 +10,11 @@ The primary evidence is the domain-specific engineering work below. Broader prod
 
 ---
 
-## Performance engineering proofs
+## Performance engineering projects
 
 ### [Performance Data Reliability Engine](https://github.com/vantablade-ai/performance-data-reliability-engine)
 
-**Commercial problem:** Performance platforms ingest measurements from heterogeneous training hardware, endurance systems, and wearables. Duplicate deliveries, historical corrections, stale revisions, overlapping measurements, and deletions can corrupt athlete analytics when source identity and authority are not modeled explicitly.
+**The challenge:** Performance platforms ingest measurements from heterogeneous training hardware, endurance systems, and wearables. Duplicate deliveries, historical corrections, stale revisions, overlapping measurements, and deletions can corrupt athlete analytics when source identity and authority are not modeled explicitly.
 
 **Implementation:** Python/FastAPI, Pydantic, and transactional SQLite; three synthetic provider adapters, tenant-scoped athlete/session identity mappings, immutable delivery and revision history, highest-valid-revision reconciliation, tombstones, metric-specific source authority, quality-aware deterministic calculations, and traceable API responses.
 
@@ -29,9 +29,9 @@ The primary evidence is the domain-specific engineering work below. Broader prod
 
 **Verification:** 45 automated tests passed with zero skipped; GitHub Actions passed on Python 3.11–3.14. The offline demonstration reproduces the final summary after reconciliation and reopening the database. [Repository and reproducible demo](https://github.com/vantablade-ai/performance-data-reliability-engine) · [Verification record](https://github.com/vantablade-ai/performance-data-reliability-engine/blob/main/docs/verification.md).
 
-**Commercial relevance:** Athlete data integrations, performance analytics backends, measurement-data reliability, and traceable infrastructure for downstream AI-assisted coaching or decision support.
+**Industry applications:** Athlete data integrations, performance analytics backends, measurement-data reliability, and traceable infrastructure for downstream AI-assisted coaching or decision support.
 
-**Evidence boundary:** Synthetic providers and local SQLite only; no real athlete data, live vendor connectivity, production authentication, scientific validation, or production-scale claims. The engine is deterministic and does not itself implement AI.
+**Implementation scope and limitations:** Synthetic providers and local SQLite only; no real athlete data, live vendor connectivity, production authentication, scientific validation, or production-scale claims. The engine is deterministic and does not itself implement AI.
 
 ---
 
@@ -45,7 +45,7 @@ The primary evidence is the domain-specific engineering work below. Broader prod
 - Evidence-grounded AI interpretation and controlled decision support
 - Personalized training technology and performance software platforms
 
-These are areas of focus, not claims that all capabilities have already been implemented or scientifically validated. New proofs will be added only when implemented and verified.
+These are areas of focus, not claims that all capabilities have already been implemented or scientifically validated. New projects will be added only when implemented and verified.
 
 ## Engineering philosophy
 
@@ -64,7 +64,7 @@ Reliable intelligence begins with reliable data. Measurements, observations and 
 The following work establishes the transferable technical foundations behind my performance technology focus:
 
 - [Engineering foundations](engineering-foundations/README.md) — production-derived backend reliability, controlled AI, data intake, webhook workflows, automation and detailed capability evidence.
-- [Implemented product systems](product-systems/README.md) — existing VantaBlade product case studies, preserved in their original domain and evidence boundaries.
+- [Implemented product systems](product-systems/README.md) — existing VantaBlade product case studies, preserved in their original domain and implementation scope and limitations.
 
 ## Collaboration
 
