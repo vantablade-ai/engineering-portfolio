@@ -183,7 +183,7 @@ The surrounding product environment includes typed frontend/backend contracts an
 - CRM, campaign, review, and internal operations tooling
 - deterministic systems augmented by controlled AI narrative or decision support
 
-## 9. Related public proof repositories
+## 9. Related engineering repositories
 
 - [Reliable Data Intake Pipeline](https://github.com/vantablade-ai/reliable-data-intake-pipeline) isolates normalization, canonical data models, conservative deduplication, conflicts, provenance, and idempotent intake.
 - [Reliable Webhook Workflow](https://github.com/vantablade-ai/reliable-webhook-workflow) isolates durable intake, persisted jobs, atomic claims, retries, leases, recovery, and dead-letter behavior.
