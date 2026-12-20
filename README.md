@@ -6,7 +6,7 @@ Product Systems • APIs • Data Pipelines • Integrations • Intelligent Aut
 
 I engineer complete product systems across frontend interfaces, typed contracts, backend services, persistence, external integrations, workflow state, automation, applied AI, reporting, and operator tooling.
 
-The strongest evidence in this portfolio is the implemented VantaBlade product environment: customer-facing and internal systems in which those capabilities operate together. The production-derived backend reliability case study documents selected mechanisms from the private Reactive Radar subsystem of RAD. Four additional standalone public repositories isolate recurring patterns so reliability, AI-control, integration, and automation decisions can be inspected independently.
+The strongest evidence in this portfolio is the implemented VantaBlade product environment: customer-facing and internal systems in which those capabilities operate together. The production-derived backend reliability case study documents selected mechanisms from the private Reactive Radar subsystem of RAD. A domain-specific human performance engineering proof applies these capabilities to athlete measurement pipelines. Four additional standalone public repositories isolate recurring patterns so reliability, AI-control, integration, and automation decisions can be inspected independently.
 
 My strongest technical differentiation is end-to-end product ownership, with particular depth in backend/API engineering, data and workflow reliability, external integrations, intelligent automation, controlled applied AI, and operational tooling.
 
@@ -25,6 +25,31 @@ I work across a system's complete delivery boundary:
 - reporting, analytics, approval flows, and internal operational controls
 
 VantaBlade builds security products, but the engineering capability demonstrated by those products is broader than the security domain. The same system patterns apply to SaaS products, assessment and reporting tools, data-enrichment workflows, paid digital products, internal operations platforms, and AI-assisted decision systems.
+
+---
+
+## Featured human performance technology
+
+### [Performance Data Reliability Engine](https://github.com/vantablade-ai/performance-data-reliability-engine)
+
+**Commercial problem:** Performance platforms ingest measurements from heterogeneous training hardware, endurance systems, and wearables. Duplicate deliveries, historical corrections, stale revisions, overlapping measurements, and deletions can corrupt athlete analytics when source identity and authority are not modeled explicitly.
+
+**Implementation:** Python/FastAPI, Pydantic, and transactional SQLite; three synthetic provider adapters, tenant-scoped athlete/session identity mappings, immutable delivery and revision history, highest-valid-revision reconciliation, tombstones, metric-specific source authority, quality-aware deterministic calculations, and traceable API responses.
+
+| Demonstration event | Calculated strength volume (kg-reps) |
+| --- | ---: |
+| Initial ingestion | 2,400 |
+| Duplicate delivery | 2,400 |
+| Historical correction | 2,200 |
+| Late stale revision | 2,200 |
+| Record deletion | 1,600 |
+| Replay after deletion | 1,600 |
+
+**Verification:** 45 automated tests passed with zero skipped; GitHub Actions passed on Python 3.11–3.14. The offline demonstration reproduces the final summary after reconciliation and reopening the database. [Repository and reproducible demo](https://github.com/vantablade-ai/performance-data-reliability-engine) · [Verification record](https://github.com/vantablade-ai/performance-data-reliability-engine/blob/main/docs/verification.md).
+
+**Commercial relevance:** Athlete data integrations, performance analytics backends, measurement-data reliability, and traceable infrastructure for downstream AI-assisted coaching or decision support.
+
+**Evidence boundary:** Synthetic providers and local SQLite only; no real athlete data, live vendor connectivity, production authentication, scientific validation, or production-scale claims. The engine is deterministic and does not itself implement AI.
 
 ---
 
